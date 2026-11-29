@@ -1,7 +1,7 @@
 <script setup lang="ts">
     import AppLayout from '@/layouts/admin/AppLayout.vue';
     import StatBox from '@/components/widgets/StatBox.vue'
-    import AreaChart from '@/components/widgets/charts/AreaChart.vue'
+    import Chart01 from '@/components/widgets/charts/Chart01.vue'
 </script>
 
 <script lang="ts">
@@ -27,13 +27,13 @@
                 title="Total Revenue"
                 stat="$9,758"
                 statRate="11.67"
-                icon="Cog" 
+                icon="Dollar" 
             />
         </div>
     </div>
 
     <div class="col-span-12 space-y-6 xl:col-span-8">
-        <AreaChart />
+        <Chart01 />
     </div>
 
     <div class="col-span-12 space-y-6 xl:col-span-4">
