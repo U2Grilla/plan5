@@ -20,10 +20,7 @@
         id="app-container" 
         class="flex h-screen overflow-hidden"
     >
-        <SideNav v-model="sidebarToggle" 
-            :onMouseenter="onMouseenter" 
-            :onMouseleave="onMouseleave"             
-        />
+        <SideNav v-model="sidebarToggle" />
 
         <div class="relative flex flex-col flex-1 overflow-x-hidden overflow-y-auto">
             <SideToggleOverlay v-model="sidebarToggle" />

@@ -8,8 +8,8 @@ import Dollar from '@primeicons/vue/dollar';
 const props = defineProps<{
     title: string;
     stat: string;
-    statRate: float;
-    icon: string;
+    statRate: number;
+    icon: keyof typeof iconMap;
 }>();
 
 const iconMap = {
